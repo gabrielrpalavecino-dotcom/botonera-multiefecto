@@ -1,0 +1,18 @@
+Botonera FX — © Krusty Web App Division Madrid 2026
+Todos los derechos reservados.
+
+Se permite usar y probar la aplicación. Queda prohibido copiar,
+modificar, desofuscar, redistribuir o vender el código sin
+autorización escrita del autor. Para pedir un cambio, sugerirlo
+al autor: los cambios se hacen sobre la fuente limpia y se vuelve
+a publicar la versión cerrada.
+
+Sonidos: grabaciones reales de Wikimedia Commons en dominio
+público o CC0, salvo:
+- Teléfono: «Model 500 Telephone British ring», de CianMcCann,
+  CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- Portazo: «Slam closet door», de Gravity Sound,
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+Esos sonidos conservan sus licencias originales.
+
+EL SOFTWARE SE ENTREGA «TAL CUAL», SIN GARANTÍA DE NINGÚN TIPO.
